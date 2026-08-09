@@ -164,7 +164,7 @@ ul {
 
 /* —— Page —— */
 .page {
-  width: min(1000px, calc(100% - 2rem));
+  width: min(1280px, calc(100% - 2rem));
   margin: 1.5rem auto 0;
   position: relative;
   display: flex;
@@ -326,9 +326,13 @@ ul {
 /* —— Columns —— */
 .columns {
   display: grid;
-  grid-template-columns: 1.05fr 1fr 1fr;
+  grid-template-columns: 1.05fr 1fr 1fr 0.95fr;
   gap: 1.15rem;
   align-items: start;
+}
+
+.col--workshops {
+  grid-column: 4;
 }
 
 .col {
@@ -349,6 +353,7 @@ ul {
 .col:nth-child(1) { animation-delay: 0.15s; }
 .col:nth-child(2) { animation-delay: 0.22s; }
 .col:nth-child(3) { animation-delay: 0.29s; }
+.col:nth-child(4) { animation-delay: 0.36s; }
 
 /* Org list */
 .col__head {
@@ -704,6 +709,42 @@ ul {
   background: #9a7fd4;
 }
 
+/* —— Workshops —— */
+.workshop-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  margin: 0;
+  padding: 0.35rem 0.15rem 0.15rem;
+  list-style: none;
+}
+
+.workshop-item {
+  position: relative;
+  padding-left: 1rem;
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+.workshop-item::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #8a96a8;
+  font-weight: 700;
+}
+
+.workshop-name {
+  font-weight: 800;
+  color: #111;
+}
+
+.workshop-topic {
+  font-size: 0.72em;
+  font-weight: 400;
+  color: #a3adb9;
+}
+
 /* —— Checklist —— */
 .checklist {
   background: var(--white);
@@ -813,7 +854,7 @@ ul {
 
 /* —— Footer —— */
 .footer {
-  width: min(1000px, calc(100% - 2rem));
+  width: min(1280px, calc(100% - 2rem));
   margin: 0 auto 2rem;
   display: flex;
   justify-content: space-between;
@@ -880,6 +921,10 @@ ul {
     grid-template-columns: 1fr;
   }
 
+  .col--workshops {
+    grid-column: auto;
+  }
+
   .col--people {
     max-height: 28rem;
   }
@@ -887,7 +932,7 @@ ul {
 
 @media (max-width: 640px) {
   .page {
-    width: min(100% - 2.75rem, 1000px);
+    width: min(100% - 2.75rem, 1280px);
     margin-top: 0.85rem;
     gap: 1rem;
   }
@@ -1033,7 +1078,7 @@ ul {
   .footer {
     flex-direction: column;
     align-items: flex-start;
-    width: min(100% - 2.75rem, 1000px);
+    width: min(100% - 2.75rem, 1280px);
   }
 
   .col,
@@ -1062,7 +1107,7 @@ ul {
 @media (max-width: 400px) {
   .page,
   .footer {
-    width: min(100% - 2rem, 1000px);
+    width: min(100% - 2rem, 1280px);
   }
 
   .hero {
